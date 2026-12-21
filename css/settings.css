@@ -1,8 +1,0 @@
-/* الإعدادات (للمطوّر فقط) */
-#settings .st-sg{max-width:640px;margin:10px auto 18px}
-#settings .st-sg .pb{min-height:150px}
-#settings #stgSync{max-width:640px;margin:0 auto}
-#settings .st-btns{margin-top:10px}
-#settings code{direction:ltr;unicode-bidi:embed;background:var(--bg);padding:1px 5px;border-radius:5px}
-.pg4 .pb[data-p="settings"]{grid-column:2;grid-row:4}
-@media (max-width:760px){.pg4 .pb[data-p="settings"]{grid-column:auto;grid-row:auto}}
