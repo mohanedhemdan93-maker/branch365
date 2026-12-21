@@ -1,0 +1,24 @@
+/* Call Center: بطاقات مقارنة الفترتين، جلب الشيت تلقائيًا، منطقة رفع الملفات */
+/* compare-periods KPI cards: compact, bolder, filled */
+#t14 .kg{grid-template-columns:repeat(auto-fill,minmax(150px,200px));gap:8px}
+#t14 .kc{padding:8px 10px;border-radius:10px}
+#t14 .kc h3{font-size:14px;font-weight:800;color:var(--tx);margin:0 0 4px;line-height:1.35}
+#t14 .kc .r{font-size:15px;font-weight:800}
+#t14 .kc .r b{font-size:22px;font-weight:800}
+#t14 .kc .dl{margin-top:4px;font-size:15px;font-weight:800}
+#af .afr{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+#af .afr label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--mu)}
+#af .afr input{font:inherit;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--tx)}
+#af .bk[disabled]{opacity:.55;cursor:wait}
+/* upload area: three boxes side by side */
+.upg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:12px;align-items:stretch;margin:0 0 12px}
+.upg>*{margin:0!important;min-width:0}
+.upg .drop{justify-content:center;padding:18px 14px}
+.upg #af .afr{flex-direction:column;align-items:stretch}
+.upg #af .afr input{width:100%;box-sizing:border-box}
+.upg #af .bk{width:100%}
+.upg #flw #fl{max-height:230px;overflow:auto}
+.upg #fl:empty::before{content:"لا توجد ملفات مرفوعة بعد";color:var(--mu);font-size:13px}
+
+/* خانة مفتاح الوصول + زرار الإظهار */
+.afk{display:flex;gap:6px;align-items:center}.afk input{flex:1;min-width:0}.afk button{border:1px solid var(--bd);background:var(--bg);color:var(--tx);border-radius:10px;padding:6px 10px;cursor:pointer}

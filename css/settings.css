@@ -1,0 +1,17 @@
+/* الإعدادات (للمطوّر فقط) */
+#settings .st-sg{max-width:640px;margin:10px auto 18px}
+#settings .st-sg .pb{min-height:150px}
+#settings #stgSync{max-width:640px;margin:0 auto}
+#settings .st-btns{margin-top:10px}
+#settings code{direction:ltr;unicode-bidi:embed;background:var(--bg);padding:1px 5px;border-radius:5px}
+.pg4 .pb[data-p="settings"]{grid-column:2;grid-row:4}
+@media (max-width:760px){.pg4 .pb[data-p="settings"]{grid-column:auto;grid-row:auto}}
+
+/* مرجع أسماء الفروع */
+.br-ov{position:fixed;inset:0;z-index:1600;background:rgba(0,0,0,.55);display:grid;place-items:center;padding:12px}
+.br-card{width:min(720px,100%)}
+.br-q,.br-t{width:100%;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}
+.br-t{min-height:240px;resize:vertical;line-height:1.7}
+.br-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;max-height:52vh;overflow:auto;margin:10px 0}
+.br-item{padding:9px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);font:inherit;font-size:13.5px;text-align:start;cursor:pointer;transition:border-color .15s,background .15s}
+.br-item:hover{border-color:var(--pr);background:rgba(var(--pr-rgb),.08)}
